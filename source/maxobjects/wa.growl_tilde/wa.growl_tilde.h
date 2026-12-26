@@ -1,6 +1,6 @@
 #ifndef GrowlH
 #define GrowlH
-
+/*
 #include "c74_min.h"
 using namespace c74::min;
 
@@ -57,5 +57,5 @@ namespace Growl
    };
 
 } // namespace Growl
-
+*/
 #endif // GrowlH
